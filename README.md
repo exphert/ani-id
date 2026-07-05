@@ -5,6 +5,8 @@
 \ \  __ \  \ \ \-.  \  \ \ \  __ \ \ \  \ \ \/\ \
  \ \_\ \_\  \ \_\\"\_\  \ \_\     \ \_\  \ \____-
   \/_/\/_/   \/_/ \/_/   \/_/      \/_/   \/____/
+
+   Yet another ani-cli alternative. By Exphert.
 ```
 
 Yet another [ani-cli](https://github.com/pystardust/ani-cli) alternative. Browse anime from OtakuDesu, Samehadaku or ANY website you want!, search titles, browse episodes, and pick streaming or download links -- all from the terminal.
